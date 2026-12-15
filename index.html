@@ -10,18 +10,66 @@
 
 <meta name="google-site-verification" content="thx-6OzIR1m-y4X4T5IUi3jjoHMxPMcnJMcGZt7dmZk" />
 <meta name="robots" content="index, follow, noai, noimageai">
+
+<!-- Dados estruturados para o Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://essenciahorizonte-dev.github.io/essencia-horizonte/#organization",
+      "name": "Essência Horizonte",
+      "alternateName": "Essência Horizonte — Soluções Digitais",
+      "description": "Empresa moçambicana de soluções digitais, especializada em criação de sites profissionais, cartazes animados e presença digital para negócios.",
+      "url": "https://essenciahorizonte-dev.github.io/essencia-horizonte/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://essenciahorizonte-dev.github.io/essencia-horizonte/images/logo.png"
+      },
+      "founder": {
+        "@id": "https://essenciahorizonte-dev.github.io/essencia-horizonte/#founder"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Moçambique"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://essenciahorizonte-dev.github.io/essencia-horizonte/#founder",
+      "name": "Liedson Arnaldo Chana",
+      "jobTitle": "Fundador e CEO",
+      "worksFor": {
+        "@id": "https://essenciahorizonte-dev.github.io/essencia-horizonte/#organization"
+      }
+    }
+  ]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body id="topo">
 
 <!-- Site e conteúdo propriedade da Essência Horizonte. Cópia ou reconstrução automática não autorizada. -->
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="index.html">Essência <span>Horizonte</span></a>
+
+    <a class="logo" href="index.html">
+      <img
+        src="images/logo.png"
+        alt="Logótipo da Essência Horizonte"
+        style="width:44px;height:44px;object-fit:contain;vertical-align:middle;"
+      >
+      Essência <span>Horizonte</span>
+    </a>
+
     <nav class="main-nav" id="main-nav">
       <a href="index.html" class="ativo">Início</a>
       <a href="index.html#sobre">Sobre nós</a>
@@ -30,6 +78,7 @@
       <a href="contacto.html">Contacto</a>
       <a class="btn btn-primary btn-nav" href="https://wa.me/258856948694" target="_blank" rel="noopener">💬 Falar no WhatsApp</a>
     </nav>
+
     <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span><span></span>
     </button>
@@ -57,41 +106,41 @@
       <h2>Quem cuida do seu site é gente de verdade.</h2>
       <p class="sobre-intro">Não somos só uma agência. Somos uma equipa moçambicana que acompanha cada projeto do início ao fim, para que o seu negócio tenha uma presença online à altura do trabalho que já faz no dia a dia.</p>
 
-  <div class="equipa-grid">
+      <div class="equipa-grid">
 
-  <div class="pessoa-card">
-    <div class="foto-frame">
-      <img src="images/fundador.jpg" alt="Liedson Chana">
-    </div>
-    <h3>Liedson Chana</h3>
-    <div class="pessoa-cargo">Fundador &amp; CEO</div>
-  </div>
+        <div class="pessoa-card">
+          <div class="foto-frame">
+            <img src="images/fundador.jpg" alt="Liedson Chana">
+          </div>
+          <h3>Liedson Chana</h3>
+          <div class="pessoa-cargo">Fundador &amp; CEO</div>
+        </div>
 
-  <div class="pessoa-card">
-    <div class="foto-frame">
-      <img src="images/nicole-afonso.jpg" alt="Nicole Afonso">
-    </div>
-    <h3>Nicole Afonso</h3>
-    <div class="pessoa-cargo">Atendimento e Consulta</div>
-  </div>
+        <div class="pessoa-card">
+          <div class="foto-frame">
+            <img src="images/nicole-afonso.jpg" alt="Nicole Afonso">
+          </div>
+          <h3>Nicole Afonso</h3>
+          <div class="pessoa-cargo">Atendimento e Consulta</div>
+        </div>
 
-  <div class="pessoa-card">
-    <div class="foto-frame">
-      <img src="images/equipa-1.jpg" alt="Pedro Macamo">
-    </div>
-    <h3>Pedro Macamo</h3>
-    <div class="pessoa-cargo">Design &amp; Criação</div>
-  </div>
+        <div class="pessoa-card">
+          <div class="foto-frame">
+            <img src="images/equipa-1.jpg" alt="Pedro Macamo">
+          </div>
+          <h3>Pedro Macamo</h3>
+          <div class="pessoa-cargo">Design &amp; Criação</div>
+        </div>
 
-  <div class="pessoa-card">
-    <div class="foto-frame">
-      <img src="images/equipa-2.jpg" alt="Cleiton Abreu">
-    </div>
-    <h3>Cleiton Abreu</h3>
-    <div class="pessoa-cargo">Animação de Cartazes</div>
-  </div>
+        <div class="pessoa-card">
+          <div class="foto-frame">
+            <img src="images/equipa-2.jpg" alt="Cleiton Abreu">
+          </div>
+          <h3>Cleiton Abreu</h3>
+          <div class="pessoa-cargo">Animação de Cartazes</div>
+        </div>
 
-</div>
+      </div>
 
       <div class="valores-grid">
         <div class="valor-item">
@@ -184,4 +233,4 @@
 
 <script src="script.js"></script>
 </body>
-          </html>
+</html>
